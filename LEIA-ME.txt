@@ -1,0 +1,4 @@
+weareviceversa.net: cópia do Web Archive (snapshot 27/02/2025, igual ao de 2019)
+Abrir index.html no browser. 
+Em falta no arquivo: images/objs.svg (fundo das linhas divisórias <hr>); robots.txt não existia.
+Fontes IBM Plex vêm do Google Fonts (precisa de internet). O formulário de newsletter usa Formspree.
